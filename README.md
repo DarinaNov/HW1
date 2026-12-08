@@ -1,2 +1,2 @@
-git add document.txt
-git commit -m "Add first paragraph"
+git branch add_second_paragraph
+git checkout add_second_paragraph
