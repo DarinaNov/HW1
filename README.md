@@ -1,1 +1,2 @@
-Моя задача проста. Мой пункт номер 5 из инструкции
+git add document.txt
+git commit -m "Add first paragraph"
